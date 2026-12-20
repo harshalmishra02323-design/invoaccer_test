@@ -1,1 +1,4 @@
-# invoaccer_test
+fastapi
+uvicorn
+pytest
+httpx
