@@ -16,3 +16,7 @@ def health():
 @app.get("/ready")
 def ready():
     return {"status": "ready"}
+
+@app.get("/")
+def root():
+    return {"service": "highland-bluff", "docs": "/docs"}
