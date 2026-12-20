@@ -1,0 +1,349 @@
+{
+ "snapshot_date": "2026-12-11",
+ "page": 3,
+ "page_size": 50,
+ "total_pages": 3,
+ "next_page": null,
+ "data": [
+  {
+   "mbr_id": "SYN-M-024288",
+   "first_name": "Stan",
+   "last_name": "Nwosu",
+   "sex": "M",
+   "birth_year": 1968,
+   "preferred_language": "en",
+   "phone": "(602) 555-0196",
+   "care_manager": "Engström K.",
+   "risk_level": "Moderate",
+   "open_gaps": [
+    "CBP",
+    "COL-E"
+   ],
+   "last_contact_at": "2026-11-26T17:19:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "mbr_id": "SYN-M-495137",
+   "first_name": "Stanley",
+   "last_name": "Prewitt",
+   "sex": "M",
+   "birth_year": 1971,
+   "preferred_language": "en",
+   "phone": "(602) 555-0176",
+   "care_manager": "Brooks T.",
+   "risk_level": "Moderate",
+   "open_gaps": [
+    "CBP",
+    "COL-E"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "mbr_id": "SYN-M-199113",
+   "first_name": "Alex",
+   "last_name": "Mayfield",
+   "sex": "F",
+   "birth_year": 1971,
+   "preferred_language": "en",
+   "phone": "(602) 555-0173",
+   "care_manager": "Gomez L.",
+   "risk_level": "Very High",
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-10-30T18:01:00Z",
+   "last_contact_outcome": "reached",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "mbr_id": "SYN-M-220756",
+   "first_name": "Clifford",
+   "last_name": "Jefferies",
+   "sex": "F",
+   "birth_year": 1971,
+   "preferred_language": "en",
+   "phone": "(602) 555-0153",
+   "care_manager": "Brooks T.",
+   "risk_level": "Very High",
+   "open_gaps": [
+    "BCS-E",
+    "COL-E",
+    "CBP"
+   ],
+   "last_contact_at": "2026-10-10T20:14:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "deceased"
+  },
+  {
+   "mbr_id": "SYN-M-363019",
+   "first_name": "Rosa",
+   "last_name": "Fairweather",
+   "sex": "F",
+   "birth_year": 1944,
+   "preferred_language": "en",
+   "phone": "(602) 555-0134",
+   "care_manager": "Huang J.",
+   "risk_level": "Moderate",
+   "open_gaps": [
+    "CBP"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "mbr_id": "SYN-M-459657",
+   "first_name": "Beatriz",
+   "last_name": "Bautista",
+   "sex": "M",
+   "birth_year": 1962,
+   "preferred_language": "en",
+   "phone": "(602) 555-0138",
+   "care_manager": "Jackson D.",
+   "risk_level": "Moderate",
+   "open_gaps": [
+    "COL-E",
+    "CBP"
+   ],
+   "last_contact_at": "2026-08-14T20:27:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "mbr_id": "SYN-M-284333",
+   "first_name": "William",
+   "last_name": "Castellano",
+   "sex": "F",
+   "birth_year": 1966,
+   "preferred_language": "en",
+   "phone": "(602) 555-0190",
+   "care_manager": "Gomez L.",
+   "risk_level": "Moderate",
+   "open_gaps": [
+    "CBP",
+    "COL-E",
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-10-14T19:25:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "mbr_id": "SYN-M-659049",
+   "first_name": "Walter",
+   "last_name": "Jefferies",
+   "sex": "M",
+   "birth_year": 1948,
+   "preferred_language": "es",
+   "phone": "(602) 555-0126",
+   "care_manager": "Engström K.",
+   "risk_level": "Very High",
+   "open_gaps": [
+    "CBP"
+   ],
+   "last_contact_at": "2026-12-09T16:58:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "mbr_id": "SYN-M-712695",
+   "first_name": "Irene",
+   "last_name": "Lomeli",
+   "sex": "M",
+   "birth_year": 1942,
+   "preferred_language": "en",
+   "phone": "(602) 555-0158",
+   "care_manager": "Jackson D.",
+   "risk_level": "Moderate",
+   "open_gaps": [
+    "CBP"
+   ],
+   "last_contact_at": "2026-09-13T18:39:00Z",
+   "last_contact_outcome": "reached",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "mbr_id": "SYN-M-058316",
+   "first_name": "Thanh",
+   "last_name": "Kowalczyk",
+   "sex": "F",
+   "birth_year": 1975,
+   "preferred_language": "es",
+   "phone": "5550100",
+   "care_manager": "Gomez L.",
+   "risk_level": "Moderate",
+   "open_gaps": [
+    "COL-E",
+    "CBP"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "pending"
+  },
+  {
+   "mbr_id": "SYN-M-138241",
+   "first_name": "Lucia",
+   "last_name": "Oyelaran",
+   "sex": "F",
+   "birth_year": 1956,
+   "preferred_language": "en",
+   "phone": "(602) 555-0150",
+   "care_manager": "Jackson D.",
+   "risk_level": "High",
+   "open_gaps": [
+    "CBP"
+   ],
+   "last_contact_at": "2026-11-03T20:04:00Z",
+   "last_contact_outcome": "reached",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "mbr_id": "SYN-M-770527",
+   "first_name": "Robert",
+   "last_name": "Galvan",
+   "sex": "M",
+   "birth_year": 1980,
+   "preferred_language": "en",
+   "phone": "(602) 555-0126",
+   "care_manager": "Huang J.",
+   "risk_level": "Moderate",
+   "open_gaps": [
+    "COL-E",
+    "CBP"
+   ],
+   "last_contact_at": "2026-09-10T23:53:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "mbr_id": "SYN-M-516653",
+   "first_name": "Imani",
+   "last_name": "Castellano",
+   "sex": "F",
+   "birth_year": 1946,
+   "preferred_language": "es",
+   "phone": "(602) 555-0155",
+   "care_manager": "Farouk S.",
+   "risk_level": "Moderate",
+   "open_gaps": [
+    "CBP"
+   ],
+   "last_contact_at": "2026-10-23T21:35:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "mbr_id": "SYN-M-601828",
+   "first_name": "Raymond",
+   "last_name": "Galvan",
+   "sex": "F",
+   "birth_year": 1958,
+   "preferred_language": "es",
+   "phone": "(602) 555-0165",
+   "care_manager": "Engström K.",
+   "risk_level": "Moderate",
+   "open_gaps": [
+    "COL-E"
+   ],
+   "last_contact_at": "2026-09-12T21:57:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "mbr_id": "SYN-M-867147",
+   "first_name": "Dolores",
+   "last_name": "Prewitt",
+   "sex": "F",
+   "birth_year": 1953,
+   "preferred_language": "es",
+   "phone": "(602) 555-0194",
+   "care_manager": "Farouk S.",
+   "risk_level": "Very High",
+   "open_gaps": [
+    "COL-E",
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-09-10T20:22:00Z",
+   "last_contact_outcome": "no_answer",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  }
+ ]
+}
